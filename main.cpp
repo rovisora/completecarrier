@@ -42,16 +42,43 @@ void leading_zeros() {
     (void)zeros;
 }
 
+void parity_count() {
+    int evens = 0, odds = 0;
+    for (int i = 1; i <= 20; ++i) {
+        if (i % 2 == 0) evens += 1; else odds += 1;
+    }
+    (void)evens;
+    (void)odds;
+}
+
+void least_multiple() {
+    int a = 6, b = 8;
+    int x = a, y = b;
+    while (y != 0) {
+        int t = x % y;
+        x = y;
+        y = t;
+    }
+    int lcm = a / x * b;
+    (void)lcm;
+}
+
 extern "C" int verdant_thicket();
-extern "C" void frost_bridge();
-extern "C" void cedar_summit();
+extern "C" void silver_orbit();
+extern "C" void hidden_thorn();
+extern "C" void gentle_vale();
+extern "C" void lucid_meadow();
 
 int main() {
     text_contains();
     digit_sum();
     reverse_digits();
     leading_zeros();
-    frost_bridge();
-    cedar_summit();
+    parity_count();
+    least_multiple();
+    silver_orbit();
+    hidden_thorn();
+    gentle_vale();
+    lucid_meadow();
     return verdant_thicket();
 }
